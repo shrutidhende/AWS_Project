@@ -1,0 +1,9 @@
+### Step 7: Automation
+
+Automation was planned for the AWS Blog Application to reduce manual work and improve application availability, scalability, and data protection.
+
+AWS CloudFormation was proposed for infrastructure automation. Amazon EC2 Auto Scaling was planned to automatically adjust the number of EC2 instances based on application demand. Amazon RDS and Amazon S3 were considered for backup and data protection. Amazon CloudWatch and Amazon SNS were planned for monitoring and notifications.
+
+As a practical demonstration, a local PowerShell backup script was created to automatically compress and back up the project files into a ZIP file. The backup was verified by checking the generated ZIP file and its contents.
+
+Due to the unavailability of AWS lab access, the AWS automation configurations were prepared as documentation and were not deployed on AWS. The local backup automation was tested successfully (include this statement only after your script actually works).

@@ -1,0 +1,34 @@
+
+AWS BLOG APPLICATION - BACKUP PLAN
+
+1. Application Files
+Service: Amazon S3
+Backup: Store important blog files and images.
+Protection: Enable encryption and restrict access.
+
+2. Database Backup
+Service: Amazon RDS
+Backup Method: Automated backups
+Backup Schedule: Daily (proposed)
+Retention Period: 7 days (proposed)
+
+3. Infrastructure Backup
+Tool: AWS CloudFormation
+Backup Method: Keep copies of infrastructure templates in the project folder and version control.
+
+4. Backup Monitoring
+Service: Amazon CloudWatch
+Purpose: Monitor backup-related events and notify the administrator of failures where configured.
+
+5. Recovery
+Use available backup copies to restore data or infrastructure when required.
+Restoration should be tested before relying on backups.
+
+Benefits:
+- Protects important data
+- Helps recover from accidental deletion
+- Reduces risk of data loss
+- Improves disaster recovery readiness
+
+Note:
+This is a proposed backup plan. No AWS backups have been created.

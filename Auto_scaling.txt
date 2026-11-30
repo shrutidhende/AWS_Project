@@ -1,0 +1,40 @@
+
+AUTO SCALING CONFIGURATION
+
+Project: AWS Blog Application
+
+AWS Service:
+Amazon EC2 Auto Scaling
+
+Launch Template:
+Blog-WebServer-Launch-Template
+
+Minimum Instances: 2
+Desired Instances: 2
+Maximum Instances: 4
+
+Scaling Policy:
+Target Tracking Scaling Policy
+
+Target CPU Utilization:
+70% (illustrative target)
+
+Scale-Out:
+When average CPU utilization stays above the configured target,
+Auto Scaling may add EC2 instances, subject to policy settings.
+
+Scale-In:
+When demand decreases and scaling conditions are met,
+Auto Scaling may remove extra instances.
+
+Health Checks:
+Use EC2 and/or load balancer health checks as configured.
+
+Availability:
+Deploy instances across two Availability Zones where supported.
+
+Purpose:
+Maintain application availability and handle changes in traffic.
+
+Note:
+This is a proposed configuration. It has not been activated in AWS.

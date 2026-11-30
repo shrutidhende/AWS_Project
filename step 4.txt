@@ -1,0 +1,20 @@
+### Step 4: Infrastructure as Code Using AWS CloudFormation
+
+AWS CloudFormation is an Infrastructure as Code (IaC) service that allows users to define and manage AWS resources using templates written in YAML or JSON.
+
+For this project, I prepared a CloudFormation template named `blog-infrastructure.yaml`. The template describes the foundational infrastructure required for the blog web application.
+
+The template includes:
+
+- Virtual Private Cloud (VPC)
+- Two public subnets
+- Internet Gateway
+- Public route table and route associations
+- Load Balancer security group
+- Application security group
+- Amazon S3 bucket with server-side encryption and public access blocked
+- Outputs for resource information
+
+The template was written in YAML format using Visual Studio Code. I performed local template validation using CloudFormation Linter (cfn-lint) to check the template structure, resource definitions, properties and potential issues.
+
+Since I did not have an AWS account, the template was not deployed to AWS. The infrastructure configuration was prepared and locally validated as part of the simulated project.

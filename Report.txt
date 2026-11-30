@@ -1,0 +1,18 @@
+### Step 2: Development of Sample Web Application
+
+In this step, I developed a sample blog website named "Shruti's Cloud Blog" using HTML and CSS.
+
+The website contains a home page, About section, blog posts related to Cloud Computing and AWS, and a Contact section.
+
+HTML was used to create the structure and content of the website, while CSS was used for styling, layout, colors, navigation and responsive design.
+
+The application was tested locally on my computer using a web browser. Since I did not have AWS account access, the website was not deployed to an AWS EC2 instance.
+
+**Tools Used:**
+- Visual Studio Code
+- HTML
+- CSS
+- Google Chrome
+- Local computer
+
+**Result:** A working sample blog application was developed and tested locally.

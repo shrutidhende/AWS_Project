@@ -1,0 +1,68 @@
+
+AWS BLOG APPLICATION - CLOUDWATCH ALARM CONFIGURATION
+
+Project:
+Scalable Blog / Personal Web Application
+
+Monitoring Service:
+Amazon CloudWatch
+
+1. EC2 CPU UTILIZATION ALARM
+
+Metric: CPU Utilization
+Threshold: Greater than 80%
+Evaluation Period: 5 minutes
+Action: Send notification through SNS
+Purpose: Detect high server CPU usage.
+
+2. EC2 STATUS CHECK ALARM
+
+Metric: Status Check Failed
+Condition: Status check failure detected
+Action: Send notification through SNS
+Purpose: Detect EC2 health problems.
+
+3. APPLICATION LOAD BALANCER HEALTH
+
+Metric: Healthy Host Count
+Condition: Healthy host count below 1
+Action: Send notification through SNS
+Purpose: Detect when no healthy application server
+is available.
+
+4. APPLICATION ERROR ALARM
+
+Metric: HTTP 5XX Errors
+Threshold: More than 10 errors in 5 minutes
+Action: Send notification through SNS
+Purpose: Detect server-side errors.
+
+5. RDS CPU ALARM
+
+Metric: Database CPU Utilization
+Threshold: Greater than 80%
+Evaluation Period: 5 minutes
+Action: Send notification through SNS
+Purpose: Detect high database CPU usage.
+
+6. RDS CONNECTION MONITORING
+
+Metric: Database Connections
+Condition: Monitor unusual increase in connections
+Action: Review database performance
+Purpose: Detect excessive database connections.
+
+7. NETWORK MONITORING
+
+Metrics:
+Network In
+Network Out
+
+Purpose:
+Monitor incoming and outgoing network traffic
+and identify unusual activity.
+
+NOTE:
+These alarm configurations are proposed for the
+academic project. They have not been activated
+in AWS because AWS account access is unavailable.

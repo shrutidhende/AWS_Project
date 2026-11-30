@@ -1,0 +1,37 @@
+
+AWS BLOG APPLICATION - SECURITY GROUP PLAN
+
+1. Blog-ALB-Security-Group
+Purpose:
+Protect the public-facing Application Load Balancer.
+
+Inbound:
+HTTP web traffic from visitors.
+
+Outbound:
+Required traffic to application servers.
+
+2. Blog-App-Security-Group
+Purpose:
+Protect the EC2 application servers.
+
+Inbound:
+HTTP traffic from Blog-ALB-Security-Group only.
+
+Outbound:
+Required communication to database and approved services.
+
+3. Blog-Database-Security-Group
+Purpose:
+Protect the database.
+
+Inbound:
+Database traffic from Blog-App-Security-Group only.
+
+Public access:
+Disabled.
+
+Note:
+These are proposed security rules for the
+academic AWS architecture. They have not
+been deployed to a live AWS environment.

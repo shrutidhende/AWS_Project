@@ -1,0 +1,21 @@
+
+AWS BLOG APPLICATION - IAM SECURITY PLAN
+
+IAM is used to manage access to AWS services.
+
+Security practices:
+
+1. Use MFA for privileged accounts.
+2. Follow Least Privilege.
+3. Use IAM Roles for EC2 applications.
+4. Do not share credentials.
+5. Do not store AWS keys in website code.
+6. Give applications only the required permissions.
+7. Review permissions regularly.
+
+Proposed EC2 IAM Role:
+Allow the blog application to access only the
+required S3 resources and monitoring services.
+
+No live IAM users, roles or policies were created
+because AWS account access was unavailable.

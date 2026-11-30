@@ -1,0 +1,40 @@
+
+AWS BLOG APPLICATION - AUTOMATION PLAN
+
+Project Name:
+Deploy a Scalable Blog/Personal Web Application with Security, Monitoring, and Automation on AWS.
+
+Objective:
+The objective is to automate infrastructure deployment, application scaling, backups, and monitoring to reduce manual work.
+
+1. Infrastructure Automation
+Tool: AWS CloudFormation
+Purpose: Create AWS infrastructure using templates.
+Resources may include VPC, subnets, security groups, EC2, S3, and other services.
+
+2. Application Scaling Automation
+Service: Amazon EC2 Auto Scaling
+Purpose: Automatically increase or decrease the number of EC2 instances based on application demand.
+
+3. Backup Automation
+Services: Amazon S3 and Amazon RDS Backup
+Purpose: Protect application files and database data through scheduled backups and retention policies.
+
+4. Monitoring Automation
+Service: Amazon CloudWatch
+Purpose: Monitor AWS resources and generate alarms when problems occur.
+
+5. Notification Automation
+Service: Amazon SNS
+Purpose: Send notifications to administrators when CloudWatch alarms are triggered.
+
+Expected Benefits:
+- Reduces manual work
+- Improves availability
+- Helps manage high traffic
+- Protects important data
+- Detects problems quickly
+
+Note:
+These configurations are proposed designs for the assignment.
+They have not been deployed in AWS because AWS lab access is unavailable.
